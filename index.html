@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EasyFrame AI</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="sample-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">EasyFrame AI</p>
+      <h1>외부지문 학습자료 만들기</h1>
+    </header>
+    <section class="panel" aria-label="지문 입력">
+      <label for="passage">영어 지문</label>
+      <textarea id="passage" rows="8" cols="45" lang="en"
+        placeholder="영어 지문을 붙여넣으세요" aria-describedby="status"></textarea>
+      <div class="actions">
+        <button id="load-example" type="button">예시 지문 불러오기</button>
+        <button id="create-guide" class="primary" type="button">학습 정리본 만들기</button>
+      </div>
+      <p id="status" role="status">현재는 예시 지문으로 샘플 정리본을 확인할 수 있어요.</p>
+    </section>
+    <section id="guide-panel" class="panel" aria-labelledby="guide-heading" hidden>
+      <div class="result-heading">
+        <h2 id="guide-heading">학습 정리본</h2>
+        <span class="sample-label">샘플 결과</span>
+      </div>
+      <div id="guide-content"></div>
+    </section>
+  </main>
+</body>
+</html>

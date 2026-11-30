@@ -1,0 +1,66 @@
+:root {
+  font-family: system-ui, "Malgun Gothic", sans-serif;
+  color: #17273a;
+  background: #edf3f8;
+  line-height: 1.65;
+}
+
+body { margin: 0; }
+
+main {
+  box-sizing: border-box;
+  max-width: 860px;
+  margin: auto;
+  padding: clamp(20px, 5vw, 48px);
+}
+
+.brand { color: #175c57; font-weight: 800; margin: 0; }
+h1 { font-size: clamp(1.65rem, 4vw, 2.5rem); line-height: 1.25; margin: 8px 0 24px; }
+h2 { margin: 0; font-size: 1.5rem; }
+h3 { margin: 0 0 8px; font-size: 1.05rem; }
+
+.panel {
+  background: white;
+  border: 1px solid #cad8e3;
+  border-radius: 16px;
+  padding: clamp(16px, 4vw, 30px);
+  margin-bottom: 20px;
+}
+
+label { font-weight: 750; }
+
+textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 8px 0 16px;
+  padding: 12px;
+  border: 1px solid #8296a8;
+  border-radius: 8px;
+  resize: vertical;
+  font: inherit;
+  color: inherit;
+}
+
+.actions, .result-heading { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+
+button {
+  padding: 9px 14px;
+  border: 1px solid #8296a8;
+  border-radius: 8px;
+  background: white;
+  color: inherit;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:hover { background: #edf3f8; }
+.primary { background: #175c57; border-color: #175c57; color: white; }
+.primary:hover { background: #104a46; }
+:focus-visible { outline: 3px solid #296bba; outline-offset: 3px; }
+#status { margin: 12px 0 0; color: #40566a; font-size: 0.94rem; }
+.sample-label { background: #d9efe8; color: #164c45; padding: 2px 9px; border-radius: 6px; font-weight: 700; }
+#guide-content section { border-top: 1px solid #dce5ed; margin-top: 18px; padding-top: 16px; }
+#guide-content p { margin: 6px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.passage-text { background: #f1f5f9; padding: 12px 16px; border-radius: 8px; }
